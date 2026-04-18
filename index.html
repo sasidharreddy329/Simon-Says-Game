@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonic Simon</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="title-panel">
+                <span class="eyebrow">SIMON DASH</span>
+                <h1>Neon Simon</h1>
+                <p class="subtitle">Repeat the pattern. Reach the highest score.</p>
+            </div>
+            <div class="hud-panel">
+                <div class="stat-card">
+                    <span>Level</span>
+                    <strong id="level">--</strong>
+                </div>
+                <div class="stat-card">
+                    <span>High Score</span>
+                    <strong id="high-score">0</strong>
+                </div>
+            </div>
+        </header>
+
+        <section class="board-shell">
+            <div class="game-board" id="game-board">
+                <button class="pad pad-red" data-color="red" id="red" aria-label="Red pad"></button>
+                <button class="pad pad-blue" data-color="blue" id="blue" aria-label="Blue pad"></button>
+                <button class="pad pad-green" data-color="green" id="green" aria-label="Green pad"></button>
+                <button class="pad pad-yellow" data-color="yellow" id="yellow" aria-label="Yellow pad"></button>
+            </div>
+
+            <div class="controls">
+                <p class="instructions" id="message">Press any key or tap START to begin</p>
+                <button id="start-btn" class="start-btn">START</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
